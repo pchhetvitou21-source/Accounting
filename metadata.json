@@ -1,0 +1,5 @@
+{
+  "name": "IPSAS Financial Reporting System",
+  "description": "Professional accounting system for IPSAS/IFRS cash-basis reporting, including Journal Entries, General Ledger, Trial Balance, and Bank Reconciliation.",
+  "requestFramePermissions": []
+}
